@@ -39,5 +39,5 @@ Estoy siempre abierto a discutir el futuro de la IA en la empresa y cómo podemo
 * **Ubicación:** Buenos Aires/Argentina
 
 ---
-*“La IA no reemplazará a las personas; las personas que usen IA reemplazarán a las que no lo hagan.”*# Introduction
+*“Enfoquémonos en el desarrollo de las capacidades de nuestros equipos. Apliquemos el concepto del Liderazgo Invertido. Comencemos por nosotros mismos.”*# Introduction
 Summary of my profile
